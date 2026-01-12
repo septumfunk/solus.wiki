@@ -33,6 +33,7 @@ To begin debugging a file with the Solus debugger, run `solus dbg <file.sol>` wh
 - `b` Toggle breakpoint
 - `rs` Restart program
 - `s` Stop program
+- `n` Break at next line
 
 ### Cursor Modes
 Typing `cm` will switch between the two available cursor modes, one which displays only the current line disassembled and one which displays from the cursor down.
