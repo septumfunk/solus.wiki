@@ -37,6 +37,7 @@ To begin debugging a file with the Solus debugger, run `solus dbg <file.sol>` wh
 
 ### Cursor Modes
 Typing `cm` will switch between the two available cursor modes, one which displays only the current line disassembled and one which displays from the cursor down.
+
 <img width="512" alt="Cursor cap ON" src="https://github.com/user-attachments/assets/f5f0a984-2e19-464f-91d3-5df86a8ec3aa" />
 <img width="512" alt="Cursor cap OFF" src="https://github.com/user-attachments/assets/2572c600-475d-4837-85d6-9d872eed5baf" />
 
@@ -52,5 +53,6 @@ You can also run scripts in the cmd line box, by first typing the `$` character.
 ```
 > $ io.println("You can write code in the input box just like this!");
 ```
+
 <img width="1106" height="694" alt="cmdline running" src="https://github.com/user-attachments/assets/e6da8f04-720c-46cb-a675-94f68faf498d" />
 <img width="1106" height="694" alt="globals" src="https://github.com/user-attachments/assets/aef26612-ab48-46e2-8fc7-11dc36d72101" />
