@@ -38,15 +38,15 @@ To begin debugging a file with the Solus debugger, run `solus dbg <file.sol>` wh
 ### Cursor Modes
 Typing `cm` will switch between the two available cursor modes, one which displays only the current line disassembled and one which displays from the cursor down.
 
-<img width="512" alt="Cursor cap ON" src="https://github.com/user-attachments/assets/f5f0a984-2e19-464f-91d3-5df86a8ec3aa" />
-<img width="512" alt="Cursor cap OFF" src="https://github.com/user-attachments/assets/2572c600-475d-4837-85d6-9d872eed5baf" />
+<img width="1106" height="694" alt="Cursor cap ON" src="https://github.com/user-attachments/assets/f5f0a984-2e19-464f-91d3-5df86a8ec3aa" />
+<img width="1106" height="694" alt="Cursor cap OFF" src="https://github.com/user-attachments/assets/2572c600-475d-4837-85d6-9d872eed5baf" />
 
 ### Panes
 There are three different right panes to display. The `stack` pane can only be displayed while a program is currently running (started and hasn't stopped or returned). You can switch between different panes by typing their names: `asm`, `stack`, `out`. All program output is piped into the debugger's `out` pane while running under the debugger.
 
-<img width="512" alt="output" src="https://github.com/user-attachments/assets/646285cb-1317-4f94-bb5c-282fad62f93a" />
-<img width="512" alt="disassembly" src="https://github.com/user-attachments/assets/be570575-ae07-4939-a758-55d91e60e2f5" />
-<img width="512" alt="breakpoints" src="https://github.com/user-attachments/assets/dec125d7-7fc0-4a5e-8c12-9679b993de73" />
+<img width="1106" height="694" alt="output" src="https://github.com/user-attachments/assets/646285cb-1317-4f94-bb5c-282fad62f93a" />
+<img width="1106" height="694" alt="disassembly" src="https://github.com/user-attachments/assets/be570575-ae07-4939-a758-55d91e60e2f5" />
+<img width="1106" height="694" alt="breakpoints" src="https://github.com/user-attachments/assets/dec125d7-7fc0-4a5e-8c12-9679b993de73" />
 
 ### CMD Script
 You can also run scripts in the cmd line box, by first typing the `$` character. Anything following this character is interpreted as code, and it runs in the same global state as code run under the debugger. Restarting the program does not clear this state, and only quitting and reopening the debugger will clear the global state.
