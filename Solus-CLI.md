@@ -5,18 +5,17 @@ The Solus CLI is a tool you can use to run, inspect, interact with, debug, and d
 To run a code file (`.sol`, usually) with the CLI tool, simply use `solus run <file.sol>` where file.sol is your script file. It should let you know of any compile errors or runtime panics (user errors) with a pretty printed line highlighted.
 ### Compile Error Example
 ```
-$ ctrc run ctr.tests/fread.ctr
-error: ctr.tests/fread.ctr:2:11
-2 | println(f)
+$ solus run sol.tests/fread.sol
+error: sol.tests/fread.sol:2:11
+2 | io.println(f)
 ~~~~~~~~~~~~~~^ Expected ';'
 ```
 ### Panic Example
 ```
-$ ctrc run ctr.tests/fread.ctr 
-ctr.tests/fread.ctr:1:11: error: Runtime Panic
-1 | let f = panic(fread("baller.txt"));
-~~~~~~~~~~~~^ Runtime Panic
-File 'baller.txt' not found
+$ solus run sol.tests/fread.sol 
+error: sol.tests/fread.sol:1:11
+1 | let f = panic(io.fread("baller.txt"));
+~~~~~~~~~~~~^ panic: 'baller.txt' not found
 ```
 After that, any program output is redirected to your terminal and the return value of the program (nil if none) will be displayed at the end.
 ```
