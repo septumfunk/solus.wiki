@@ -57,6 +57,9 @@ err(str); // err
 panic(value); // any ? panic
 assert(con); // ? panic
 type(value); // str
+
+import(path); // any ? err
+eval(src); // any ? err
 ```
 ### IO
 ```
