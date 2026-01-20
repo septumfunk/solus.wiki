@@ -18,13 +18,15 @@
 | 6 | SUB          | ABC     |reg   |lhs  |rhs  |
 | 7 | MUL          | ABC     |reg   |lhs  |rhs  |
 | 8 | DIV          | ABC     |reg   |lhs  |rhs  |
-| 9 | EQ           | ABC     |reg   |lhs  |rhs  |
-| 10| LT           | ABC     |reg   |lhs  |rhs  |
-| 11| LE           | ABC     |reg   |lhs  |rhs  |
-| 12| SETU         | AB      |upval |val  |     |
-| 13| GETU         | AB      |reg   |upval|     |
-| 14| REFU         | A       |reg   |     |     |
-| 15| SET          | ABC     |obj   |key  |val  |
-| 16| GET          | ABC     |reg   |obj  |key  |
-| 17| SUPO         | ABC     |upval |key  |val  |
-| 18| GUPO         | ABC     |reg   |upval|key  |
+| 9 | NEG          | AB      |reg   |rhs  |     |
+| 10| EQ           | ABC     |inv   |lhs  |rhs  |
+| 11| LT           | ABC     |inv   |lhs  |rhs  |
+| 12| LE           | ABC     |inv   |lhs  |rhs  |
+| 13| SETU         | AB      |upval |val  |     |
+| 14| GETU         | AB      |reg   |upval|     |
+| 15| REFU         | A       |reg   |     |     |
+| 16| NEW          | A       |reg   |     |     |
+| 17| SET          | ABC     |obj   |key  |val  |
+| 18| GET          | ABC     |reg   |obj  |key  |
+| 19| SUPO         | ABC     |upval |key  |val  |
+| 20| GUPO         | ABC     |reg   |upval|key  |
