@@ -27,34 +27,16 @@ let o = obj.new(); // obj
 let f = [o](x) { o = x; return o; }; // fun [captures](args)
 let e = err("Oh no!"); // err
 ```
-# Features
-### Error Handling
-Instead of returning nil on operations that fail, you can return `err` types that include a panic string, that is printed when you call panic on them, or by converting an `err` to a string. Most language operations such as member accesses will also return `err`s on failure, so watch out for that.
-```
-let exists = o.member;
-if type(exists) == "err" {
-  io.println(err);
-}
-panic(io.fread("test.txt"));
-```
-### Assembly Functions
-Using the `asm` keyword you can define a function as an assembly function, which uses pure VM instructions (and a little compile time magic), allowing you to make your own optimizations if you don't think my compiler is quite good enough for your needs.
-```
-let asm_fun = asm(2) [](x) {
-    GUPO 1 0 "io";
-    LOAD 2 "println";
-    GET  1 1 2;
-    CALL 2 1 0;
-    RET  2;
-};
-return asm_fun("yay!");
-```
 # Standard Library
 ### Builtin
 ```
 string(any); // str
 err(str); // err
-panic(value); // any ? panic
+unwrap(value); // any ? panic
+unwrap_or(value, or); // any
+attempt(try, catch); // any
+catch(try); // any ? err
+panic(value); // panic
 assert(con); // ? panic
 type(value); // str
 
@@ -74,4 +56,9 @@ io.fwrite(path); // ? err
 obj.new(); // obj
 obj.get(obj, key); // any ? err
 obj.set(obj, key, value);
+```
+### SOL
+```
+sol.version; // str
+sol.git; // str
 ```
