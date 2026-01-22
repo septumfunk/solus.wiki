@@ -41,6 +41,7 @@ assert(con); // ? panic
 type(value); // str
 
 import(path); // any ? err
+require(path); // any ? panic
 eval(src); // any ? err
 ```
 ### IO
@@ -56,6 +57,7 @@ io.fwrite(path); // ? err
 obj.new(); // obj
 obj.get(obj, key); // any ? err
 obj.set(obj, key, value);
+obj.stringify(obj, pretty = true, commas = false); // str
 ```
 ### SOL
 ```
